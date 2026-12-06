@@ -1,0 +1,87 @@
+
+[
+  {
+    "id": "1",
+    "title": "PNUEMAFEST 2026",
+    "date": "Dec 2–6, 2026",
+    "location": "Word Aflame Ministries, Sunshine Park, opposite City Park, Ahmadu Bello Way, Wuse 2, Abuja",
+    "category": "Gospel"
+  },
+  {
+    "id": "2",
+    "title": "The Experience 21",
+    "date": "Dec 4, 2026",
+    "location": "Tafawa Balewa Square, 45/57 Massey Bamgboshe Street, Lagos Island",
+    "category": "Gospel"
+  },
+  {
+    "id": "3",
+    "title": "Simi Live",
+    "date": "Dec 5, 2026",
+    "location": "Livespot Entertainment Center, Ikate-Lekki, Lagos",
+    "category": "Music"
+  },
+  {
+    "id": "4",
+    "title": "Daystar Christmas Concert: Yeshua Hamashiach",
+    "date": "Dec 6, 2026",
+    "location": "Daystar Christian Centre, Plot A3C, Ikosi Road, Oregun, Ikeja, Lagos",
+    "category": "Gospel"
+  },
+  {
+    "id": "5",
+    "title": "White Christmas Festival",
+    "date": "Dec 6, 2026",
+    "location": "OOPL Auditorium, Presidential Boulevard Way, Oke-Mosan, Abeokuta",
+    "category": "Festival"
+  },
+  {
+    "id": "6",
+    "title": "Davido: ORIADÉ – The Residency",
+    "date": "Dec 17–19, 2026",
+    "location": "Wole Soyinka Centre, Iganmu, Surulere, Lagos",
+    "category": "Music"
+  },
+  {
+    "id": "7",
+    "title": "Wizkid at Detty December Fest",
+    "date": "Dec 18, 2026",
+    "location": "Detty December Village, Ilubirin, Lagos",
+    "category": "Music"
+  },
+  {
+    "id": "8",
+    "title": "YBNL: The Reunion",
+    "date": "Dec 18, 2026",
+    "location": "The Oasis Ground, Coastal Road, Victoria Island, Lagos",
+    "category": "Music"
+  },
+  {
+    "id": "9",
+    "title": "BNXN at ICONIQ Fest",
+    "date": "Dec 19, 2026",
+    "location": "Lekki Coliseum, Lekki, Lagos",
+    "category": "Music"
+  },
+  {
+    "id": "10",
+    "title": "Asake: M$NEY in Lagos",
+    "date": "Dec 20, 2026",
+    "location": "The Oasis Ground, Coastal Road, Victoria Island, Lagos",
+    "category": "Music"
+  },
+  {
+    "id": "11",
+    "title": "FOLA: Cloud 9 at ICONIQ Fest",
+    "date": "Dec 20, 2026",
+    "location": "Lekki Coliseum, Lekki, Lagos",
+    "category": "Music"
+  },
+  {
+    "id": "12",
+    "title": "Adekunle Gold: The Greatest Showman",
+    "date": "Dec 26, 2026",
+    "location": "Wole Soyinka Centre, Iganmu, Surulere, Lagos",
+    "category": "Music"
+  }
+]
