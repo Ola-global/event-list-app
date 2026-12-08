@@ -25,10 +25,19 @@ A mobile application built with React Native and Expo for discovering and search
 - npm
 - Expo Go (for testing on a physical device)
 
-### Installation
-
-Clone the repository:
+## Installation
 
 ```bash
 git clone https://github.com/Ola-global/event-list-app.git
 cd event-list-app
+npm install
+```
+
+## Running the App
+
+```bash
+npx expo start
+```
+
+Scan the QR code with Expo Go to run the app on your phone.
+:::
